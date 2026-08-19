@@ -1,0 +1,20 @@
+# environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# IDE — the original repo committed .idea/, which is what this line is for
+.idea/
+.vscode/
+.DS_Store
+
+# raw MD trajectories (~76 MB) — see Data section of the README
+data/trajectories/
+*.xtc
+
+# trained models and tuner state — regenerate with src/knots/train.py
+*.h5
+*.keras
+knot_classification_tuning/
+checkpoint*

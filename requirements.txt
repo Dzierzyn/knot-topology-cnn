@@ -1,0 +1,8 @@
+# pinned to the majors the thesis code was written against
+numpy>=1.24
+mdtraj>=1.9
+scikit-learn>=1.3
+tensorflow>=2.12
+matplotlib>=3.7
+seaborn>=0.12
+keras-tuner>=1.3
